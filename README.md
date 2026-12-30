@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -44,3 +45,7 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+=======
+# Job-Portal-full-stack
+A full-stack Job Portal application built using React, TypeScript, and Spring Boot. It connects job seekers and recruiters through job listings, job applications, talent search, and profile management, providing a user-friendly platform to simplify the recruitment process.
+>>>>>>> d188f8369ad15f841c21ec7d7c6ec427ee5f548e
